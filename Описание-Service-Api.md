@@ -36,14 +36,30 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-	"image":"_image_"
-        "timestamp":"_tiestamp_"
+	"image" : "_image_"
+        "timestamp" : "_tiestamp_"
 }
 ```
 
-Ответ:
-```HTTP Status codes
+Ответ: HTTP Status codes
+
+#Отправка пульса
+
+```HTTP
+POST http://host:port/rest/pulse
+Content-Type: application/json
+Authorization: Bearer <token>
 ```
+
+Запрос:
+```JSON
+{
+          "pulse" : "_pulse_"
+          "timestamp" : "_tiestamp_"
+}
+```
+
+Ответ: HTTP Status codes
 
 #Отправка пульса
 
@@ -57,35 +73,12 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-          "pulse":"_pulse_"
-          "timestamp":"_tiestamp_"
+          "pulse" : "_pulse_"
+          "timestamp" : "_tiestamp_"
 }
 ```
 
-Ответ:
-```HTTP Status codes
-```
-
-#Отправка пульса
-
-```HTTP
-POST http://host:port/rest/pulse
-Content-Type: application/json
-Authorization: Bearer <token>
-
-```
-
-Запрос:
-```JSON
-{
-          "pulse":"_pulse_"
-          "timestamp":"_tiestamp_"
-}
-```
-
-Ответ:
-```HTTP Status codes
-```
+Ответ: HTTP Status codes
 
 #Окончание тренировки
 
@@ -99,13 +92,8 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-          "finished": 1
+          "finished" : 1
 }
 ```
 
-Ответ:
-```HTTP Status codes
-```
-
-
-
+Ответ: HTTP Status codes
