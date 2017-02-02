@@ -43,8 +43,8 @@ Authorization: Bearer <token>
 
 Ответ:
 ```HTTP Status codes
-```
 
+```
 #
 #Отправка пульса
 
@@ -63,8 +63,10 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: HTTP Status codes
+Ответ: 
+```HTTP Status codes
 
+```
 #Окончание тренировки
 
 ```HTTP
@@ -81,4 +83,7 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: HTTP Status codes
+Ответ:
+``` HTTP Status codes
+
+```
