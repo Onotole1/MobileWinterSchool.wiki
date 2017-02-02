@@ -37,7 +37,7 @@ Authorization: Bearer <token>
 ```JSON
 {
 	"image" : "_image_"
-        "timestamp" : "_tiestamp_"
+        "timestamp" : "_timestamp_"
 }
 ```
 
@@ -55,7 +55,7 @@ Authorization: Bearer <token>
 ```JSON
 {
           "pulse" : "_pulse_"
-          "timestamp" : "_tiestamp_"
+          "timestamp" : "_timestamp_"
 }
 ```
 
