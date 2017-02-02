@@ -36,7 +36,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-	"image" : "_image_"
+	"image" : "_image_",
         "timestamp" : "_timestamp_"
 }
 ```
@@ -54,7 +54,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-          "pulse" : "_pulse_"
+          "pulse" : "_pulse_",
           "timestamp" : "_timestamp_"
 }
 ```
@@ -73,7 +73,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-          "pulse" : "_pulse_"
+          "pulse" : "_pulse_",
           "timestamp" : "_tiestamp_"
 }
 ```
