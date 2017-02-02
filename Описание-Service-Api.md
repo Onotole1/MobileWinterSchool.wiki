@@ -41,7 +41,7 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: HTTP Status codes
+Ответ: ID сессии
 
 #Отправка пульса
 
@@ -56,6 +56,7 @@ Authorization: Bearer <token>
 ```JSON
 {
           "pulse" : "_pulse_",
+          "id" : "_id_",
           "timestamp" : "_tiestamp_"
 }
 ```
