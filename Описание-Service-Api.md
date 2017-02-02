@@ -41,26 +41,11 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: HTTP Status codes
-
-#Отправка пульса
-
-```HTTP
-POST http://host:port/rest/pulse
-Content-Type: application/json
-Authorization: Bearer <token>
+Ответ:
+```HTTP Status codes
 ```
 
-Запрос:
-```JSON
-{
-          "pulse" : "_pulse_",
-          "timestamp" : "_timestamp_"
-}
-```
-
-Ответ: HTTP Status codes
-
+#
 #Отправка пульса
 
 ```HTTP
