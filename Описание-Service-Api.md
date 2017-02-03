@@ -52,7 +52,7 @@ Authorization: Bearer <token>
 {
     "pulse" : "_pulse_",
     "sessionId" : "_sessionId_",
-    "timestamp" : "_tiestamp_"
+    "timestamp" : "_timestamp_"
 }
 ```
 
