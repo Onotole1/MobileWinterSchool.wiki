@@ -18,7 +18,7 @@ grant_type=password&username=<username>&password=<password>
 
 Ответ:
 
-
+```
 {
     "token_type" : "Bearer",
     "access_token": "...",
@@ -26,7 +26,7 @@ grant_type=password&username=<username>&password=<password>
 }
 
 или 409 при неверном логине/пароле
-```
+
 
 
 #Отправка фотографии
