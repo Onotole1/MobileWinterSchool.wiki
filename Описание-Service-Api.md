@@ -59,9 +59,9 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-          "pulse" : "_pulse_",
-          "id" : "_id_",
-          "timestamp" : "_tiestamp_"
+    "pulse" : "_pulse_",
+    "sessionId" : "_sessionId_",
+    "timestamp" : "_tiestamp_"
 }
 ```
 
