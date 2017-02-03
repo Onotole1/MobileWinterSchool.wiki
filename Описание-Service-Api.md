@@ -18,11 +18,11 @@ grant_type=password&username=<username>&password=<password>
 
 Ответ:
 
-```
+```JSON
 {
     "token_type" : "Bearer",
     "access_token": "...",
-    "expires_in": 1800
+    "expires_in": "1800"
 }
 ```
 или 409 при неверном логине/пароле
