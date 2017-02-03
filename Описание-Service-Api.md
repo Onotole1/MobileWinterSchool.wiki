@@ -2,8 +2,9 @@
 
 ```HTTP
 POST http://host:port/rest/token
-Content-Type: application/json
+Content-Type: application/x-www-form-urlencoded
 
+grant_type=password&username=<username>&password=<password>
 ```
 
 Запрос:
@@ -12,13 +13,16 @@ Content-Type: application/json
 	"userName" : "...",
 	"password" : "..."
 }
+
 ```
 
 Ответ:
 
-```JSON
+
 {
-    "token" : "..."
+    "token_type" : "Bearer",
+    "access_token": "...",
+    "expires_in": 1800
 }
 
 или 409 при неверном логине/пароле
