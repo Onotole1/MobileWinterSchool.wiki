@@ -24,7 +24,7 @@ grant_type=password&username=<username>&password=<password>
     "access_token": "...",
     "expires_in": 1800
 }
-
+```
 или 409 при неверном логине/пароле
 
 
