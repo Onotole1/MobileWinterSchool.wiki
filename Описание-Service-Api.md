@@ -5,16 +5,7 @@ POST http://host:port/rest/token
 Content-Type: application/x-www-form-urlencoded
 
 grant_type=password&username=<username>&password=<password>
-```
 
-Запрос:
-```JSON
-{
-	"userName" : "...",
-	"password" : "..."
-}
-
-```
 
 Ответ:
 
