@@ -40,8 +40,8 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-	"image" : "_image_",
-        "timestamp" : "_timestamp_"
+    "image" : "_image_",
+    "timestamp" : "_timestamp_"
 }
 ```
 
