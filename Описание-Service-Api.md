@@ -70,7 +70,8 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "finished" : 1
+    "finished" : 1,
+    "sessionId" : "_sessionId_"
 }
 ```
 
