@@ -51,7 +51,7 @@ Authorization: Bearer <token>
 ```JSON
 {
     "pulse" : "_pulse_",
-    "sessionId" : "_sessionId_",
+    "sessionId" : <sessionId>,
     "timestamp" : "_timestamp_"
 }
 ```
@@ -70,8 +70,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "finished" : 1,
-    "sessionId" : "_sessionId_"
+    "sessionId" : <sessionId>
 }
 ```
 
