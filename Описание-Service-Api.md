@@ -23,7 +23,7 @@ grant_type=password&username=<username>&password=<password>
 #Отправка фотографии
 
 ```HTTP
-POST http://host:port/rest/face
+POST http://host:port/rest/photo
 Content-Type: application/json
 Authorization: Bearer <token>
 
