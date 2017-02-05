@@ -50,13 +50,14 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "pulse" : "_pulse_",
+    "pulse" : <pulse>,
     "sessionId" : <sessionId>,
     "timestamp" : "_timestamp_"
 }
 ```
 
 Ответ: HTTP Status codes
+200 в случае корректного запроса
 
 #Окончание тренировки
 
@@ -74,4 +75,7 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: HTTP Status codes
+Ответ: HTTP Status codes 
+200 в случае корректного запроса
+400 - сессия не совпала с сессией в базе или сессия пуста
+409 - если сессия уже вдруг завершена
