@@ -36,7 +36,7 @@ Authorization: Bearer <token>
 }
 ```
 
-Ответ: ID сессии
+Ответ: ID сессии (int)
 
 #Отправка пульса
 
@@ -50,7 +50,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "pulse" : pulse,
+    "pulse" : [pulse],
     "sessionId" : sessionId,
     "timestamp" : "_timestamp_"
 }
