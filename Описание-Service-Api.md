@@ -50,8 +50,8 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "pulse" : <pulse>,
-    "sessionId" : <sessionId>,
+    "pulse" : pulse,
+    "sessionId" : sessionId,
     "timestamp" : "_timestamp_"
 }
 ```
@@ -76,6 +76,6 @@ Authorization: Bearer <token>
 ```
 
 Ответ: HTTP Status codes 
-200 в случае корректного запроса
-400 - сессия не совпала с сессией в базе или сессия пуста
+200 в случае корректного запроса,
+400 - сессия не совпала с сессией в базе или сессия пуста,
 409 - если сессия уже вдруг завершена
