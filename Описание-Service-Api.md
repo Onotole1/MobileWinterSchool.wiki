@@ -50,8 +50,8 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "pulse" : "(int)pulse",
-    "sessionId" : "(int)sessionId",
+    "pulse" : pulse,
+    "sessionId" : sessionId,
     "timestamp" : "_timestamp_"
 }
 ```
@@ -70,7 +70,7 @@ Authorization: Bearer <token>
 Запрос:
 ```JSON
 {
-    "sessionId" : "(int)sessionId"
+    "sessionId" : sessionId
 }
 ```
 
